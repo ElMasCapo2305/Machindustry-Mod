@@ -14,6 +14,7 @@ requirements: [
 ]
 
 consumes: {
+  power: 60
   items: [
     quartz/2
   ]
