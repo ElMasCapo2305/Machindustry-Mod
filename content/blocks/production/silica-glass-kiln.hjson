@@ -4,6 +4,7 @@ description: Funde cuarzo rico en sílice para crear vidrio. Rapido.
 size: 2
 health: 180
 category: crafting
+hasPower: true
 hasItems: true
 craftTime: 90
 updateEffect: smeltsmoke
@@ -14,7 +15,7 @@ requirements: [
 ]
 
 consumes: {
-  power: 60
+  power: 1
   items: [
     quartz/2
   ]
