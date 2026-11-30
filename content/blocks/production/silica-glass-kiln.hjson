@@ -1,0 +1,30 @@
+type: GenericCrafter
+name: Horno de Vidrio de Sílice
+description: Funde cuarzo rico en sílice para crear vidrio. Rapido.
+size: 2
+health: 180
+category: crafting
+hasItems: true
+craftTime: 90
+updateEffect: smeltsmoke
+
+requirements: [
+  copper/25
+  iron-ingot/50
+]
+
+consumes: {
+  items: [
+    quartz/2
+  ]
+}
+
+outputItem: silica-glass
+
+research: {
+  parent: coil-winder
+  requirements: [
+    copper/1250
+    iron-ingot/1000
+  ]
+}
