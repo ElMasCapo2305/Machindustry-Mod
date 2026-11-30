@@ -1,0 +1,8 @@
+name: Bobina de Cobre
+description: Cable enrollado en hierro. Base de generadores y electroimanes.
+color: "c8764a"
+cost: 0.75
+
+research: {
+  parent: copper-wire
+}
