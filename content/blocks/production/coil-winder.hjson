@@ -7,6 +7,20 @@ category: crafting
 hasItems: true
 craftTime: 150
 
+drawer: [
+  DrawDefault
+  {
+    type: DrawRegion
+    suffix: "-rotator"
+    spinSprite: true
+    rotateSpeed: 2
+  }
+  {
+    type: DrawRegion
+    suffix: "-top"
+  }
+]
+
 requirements: [
   copper/15
   iron-ingot/50
