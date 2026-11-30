@@ -21,7 +21,7 @@ consumes: {
   ]
 }
 
-outputItem: silica-glass/1
+outputItem: silica-glass/2
 
 research: {
   parent: coil-winder
