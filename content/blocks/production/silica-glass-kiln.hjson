@@ -25,6 +25,6 @@ research: {
   parent: coil-winder
   requirements: [
     copper/1250
-    iron-ingot/1000
+    iron-ingot/900
   ]
 }
