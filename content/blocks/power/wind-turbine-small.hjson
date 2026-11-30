@@ -1,0 +1,36 @@
+type: ConsumeGenerator
+name: Aerogenerador Pequeño
+description: Turbina de eje vertical. Genera poca energía de forma constante.
+size: 2
+health: 220
+category: power
+powerProduction: 0.5
+
+drawer: [
+  DrawDefault
+  {
+    type: DrawRegion
+    suffix: "-rotator"
+    spinSprite: true
+    rotateSpeed: 1.5
+  }
+  {
+    type: DrawRegion
+    suffix: "-top"
+  }
+]
+
+requirements: [
+  iron-ingot/60
+  bronze-gear/40
+  copper-coil/2
+]
+
+research: {
+  parent: prima-lux-era2
+  requirements: [
+    iron-ingot/500
+    bronze-gear/125
+    copper-coil/15
+  ]
+}
