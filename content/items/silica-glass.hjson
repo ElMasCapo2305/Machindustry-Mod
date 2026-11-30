@@ -1,0 +1,6 @@
+type: Item
+name: Vidrio de Sílice
+description: Vidrio de gran pureza en sílice. Utilizado tanto en construcción simple, como en construcción compleja.
+color: "997648"
+cost: 1
+research: quartz
