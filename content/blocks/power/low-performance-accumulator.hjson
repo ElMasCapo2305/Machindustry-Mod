@@ -1,0 +1,24 @@
+type: Battery
+name: Acumulador de Bajo Rendimiento
+description: Guarda energía para cuando falten generadores.
+category: power
+health: 25
+
+requirements: [
+  iron-ingot/25
+  copper-coil/1
+  silica-glass/10
+]
+
+consumes: {
+  powerBuffered: 2000
+}
+
+research: {
+  parent: power-node
+  requirements: [
+    silica-glass/300
+    iron-ingot/200
+    copper-coil/25
+  ]
+}
