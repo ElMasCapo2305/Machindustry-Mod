@@ -4,7 +4,7 @@ description: Turbina de eje vertical. Genera poca energía de forma constante.
 size: 2
 health: 220
 category: power
-powerProduction: 0.5
+powerProduction: 0.25
 
 drawer: [
   DrawDefault
