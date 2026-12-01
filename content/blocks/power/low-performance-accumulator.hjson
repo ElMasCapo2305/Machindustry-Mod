@@ -15,7 +15,7 @@ consumes: {
 }
 
 research: {
-  parent: power-node
+  parent: low-voltage-tower
   requirements: [
     silica-glass/300
     iron-ingot/200
