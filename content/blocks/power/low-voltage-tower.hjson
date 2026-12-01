@@ -1,0 +1,20 @@
+type: PowerNode
+name: Nodo de Energía
+description: Conecta generadores y consumidores con cables.
+category: power
+health: 60
+laserRange: 8
+maxNodes: 12
+
+requirements: [
+  iron-ingot/6
+  copper-wire/4
+]
+
+research: {
+  parent: wind-turbine-small
+  requirements: [
+    iron-ingot/500
+    copper-wire/100
+  ]
+}
