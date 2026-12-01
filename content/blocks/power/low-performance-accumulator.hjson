@@ -11,7 +11,7 @@ requirements: [
 ]
 
 consumes: {
-  powerBuffered: 2000
+  powerBuffered: 1500
 }
 
 research: {
