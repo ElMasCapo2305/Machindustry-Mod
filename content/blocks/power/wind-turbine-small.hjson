@@ -29,8 +29,7 @@ requirements: [
 research: {
   parent: prima-lux-era2
   requirements: [
-    iron-ingot/500
-    bronze-gear/125
-    copper-coil/15
+    iron-ingot/650
+    bronze-gear/200
   ]
 }
