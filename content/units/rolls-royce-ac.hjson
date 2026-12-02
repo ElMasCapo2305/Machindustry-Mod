@@ -1,0 +1,28 @@
+type: tank
+name: Autoametralladora Blindada
+description: Vehículo ligero con una ametralladora en torreta. Rápido y frágil.
+health: 300
+armor: 2
+speed: 1
+hitSize: 9
+rotateSpeed: 3
+
+weapons: [
+  {
+    name: rr-mg-turret
+    x: 0
+    y: 1
+    mirror: false
+    rotate: true
+    rotateSpeed: 8
+    reload: 9
+    bullet: {
+      type: BasicBulletType
+      damage: 20
+      speed: 3.5
+      lifetime: 45
+      width: 5
+      height: 9
+    }
+  }
+]
