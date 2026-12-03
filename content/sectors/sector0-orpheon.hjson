@@ -5,3 +5,7 @@ difficulty: 5
 captureWave: 10
 requireUnlock: false
 addStartingItems: false
+
+research: {
+  parent: colonus-core
+}
