@@ -27,4 +27,10 @@ research: {
     bronze-gear/500
     copper-coil/100
   ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: sector32-orpheon
+    }
+  ]
 }
