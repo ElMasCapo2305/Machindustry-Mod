@@ -21,7 +21,7 @@ consumes: {
 }
 
 research: {
-  parent: power-node
+  parent: low-voltage-tower
   requirements: [
     iron-ingot/1250
     bronze-gear/500
