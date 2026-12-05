@@ -1,0 +1,30 @@
+type: MendProjector
+name: Reparador
+description: Repara poco a poco los bloques cercanos.
+category: effect
+size: 1
+health: 100
+reload: 200
+range: 48
+healPercent: 18
+phaseBoost: 0
+phaseRangeBoost: 0
+
+requirements: [
+  iron-ingot/45
+  copper-coil/1
+  bronze-gear/5
+]
+
+consumes: {
+  power: 0.25
+}
+
+research: {
+  parent: power-node
+  requirements: [
+    iron-ingot/1250
+    bronze-gear/500
+    copper-coil/100
+  ]
+}
