@@ -10,6 +10,12 @@ inaccuracy: 2
 maxAmmo: 20
 targetAir: true
 
+requirements: [
+  copper/25
+  iron-ingot/15
+  bronze-gear/5
+]
+
 ammoTypes: {
   copper: {
     type: BasicBulletType
@@ -42,12 +48,6 @@ ammoTypes: {
   }
 }
 shootSound: ballista-shoot
-
-requirements: [
-  copper/25
-  iron-ingot/15
-  bronze-gear/5
-]
 
 research: {
   parent: albores-era1
