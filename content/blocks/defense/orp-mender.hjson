@@ -25,7 +25,7 @@ research: {
   requirements: [
     iron-ingot/1250
     bronze-gear/500
-    copper-coil/100
+    copper-coil/50
   ]
   objectives: [
     {
