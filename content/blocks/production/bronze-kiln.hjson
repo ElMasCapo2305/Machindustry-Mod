@@ -2,7 +2,7 @@ type: GenericCrafter
 name: Horno de Bronce
 description: Funde cobre y estaño para hacer bronce. Muy lento.
 size: 2
-health: 180
+health: 150
 category: crafting
 hasItems: true
 craftTime: 150
