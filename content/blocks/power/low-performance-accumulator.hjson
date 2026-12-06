@@ -19,7 +19,7 @@ research: {
   requirements: [
     silica-glass/300
     iron-ingot/200
-    copper-coil/25
+    copper-wire/25
   ]
   objectives: [
     {
