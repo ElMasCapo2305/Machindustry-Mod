@@ -21,4 +21,10 @@ research: {
     iron-ingot/200
     copper-coil/25
   ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: sector32-orpheon
+    }
+  ]
 }
