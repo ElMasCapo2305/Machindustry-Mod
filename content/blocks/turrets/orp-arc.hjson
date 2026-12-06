@@ -11,8 +11,9 @@ rotateSpeed: 8
 targetAir: false
 
 requirements: [
+  iron-ingot/40
+  bronze-gear/20
   copper-coil/3
-  iron-ingot/35
 ]
 
 shootType: {
@@ -27,9 +28,11 @@ consumes: {
 }
 
 research: {
-  parent: accumulator
+  parent: low-voltage-tower
   requirements: [
-    iron-ingot/200
-    copper-coil/30
+    iron-ingot/1250
+    copper-coil/50
+  ]
+  objetives: [
   ]
 }
