@@ -1,6 +1,6 @@
 type: Separator
 name: Separador de Chatarra
-description: Separa a mano la chatarra en hierro y estaño. Muy lento.
+description: Separa a mano la chatarra en hierro y estaño. Lento.
 size: 2
 health: 150
 category: crafting
