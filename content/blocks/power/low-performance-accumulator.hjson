@@ -6,7 +6,7 @@ health: 25
 
 requirements: [
   iron-ingot/25
-  copper-coil/1
+  copper-wire/1
   silica-glass/10
 ]
 
