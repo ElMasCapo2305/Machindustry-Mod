@@ -2,7 +2,7 @@ type: GenericCrafter
 name: Horno de Vidrio de Sílice
 description: Funde cuarzo rico en sílice para crear vidrio. Rapido.
 size: 2
-health: 180
+health: 150
 category: crafting
 hasPower: true
 hasItems: true
