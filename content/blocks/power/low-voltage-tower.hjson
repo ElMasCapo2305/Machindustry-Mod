@@ -2,7 +2,7 @@ type: PowerNode
 name: Nodo de Energía
 description: Conecta generadores y consumidores con cables.
 category: power
-health: 60
+health: 50
 laserRange: 8
 maxNodes: 12
 
