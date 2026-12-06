@@ -1,6 +1,6 @@
 type: GenericCrafter
 name: Trefiladora Mecánica
-description: Estira cobre hasta convertirlo en cable. Muy lenta.
+description: Estira cobre hasta convertirlo en cable. Lenta.
 size: 2
 health: 180
 category: crafting
