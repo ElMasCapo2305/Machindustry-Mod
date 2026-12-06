@@ -1,6 +1,6 @@
 type: GenericCrafter
 name: Bobinadora Mecánica
-description: Enrolla cable de cobre para hacer bobinas. Lenta.
+description: Enrolla cable de cobre para hacer bobinas. Muy lenta.
 size: 2
 health: 180
 category: crafting
