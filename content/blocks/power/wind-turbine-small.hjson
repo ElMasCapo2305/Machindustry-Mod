@@ -2,7 +2,7 @@ type: ConsumeGenerator
 name: Aerogenerador Pequeño
 description: Turbina de eje vertical. Genera poca energía de forma constante.
 size: 2
-health: 220
+health: 150
 category: power
 powerProduction: 0.25
 
