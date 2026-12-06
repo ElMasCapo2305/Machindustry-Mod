@@ -1,0 +1,34 @@
+type: ConsumeGenerator
+name: Aerogenerador Grande
+description: Turbina de eje vertical. Genera energía de forma constante.
+size: 3
+health: 300
+category: power
+powerProduction: 0.75
+
+drawer: [
+  DrawDefault
+  {
+    type: DrawRegion
+    suffix: "-rotator"
+    rotateSpeed: 1.75
+  }
+  {
+    type: DrawRegion
+    suffix: "-top"
+  }
+]
+
+requirements: [
+  iron-ingot/75
+  bronze-gear/50
+  copper-coil/4
+]
+
+research: {
+  parent: z-prima-lux-era2
+  requirements: [
+    iron-ingot/750
+    bronze-gear/250
+  ]
+}
