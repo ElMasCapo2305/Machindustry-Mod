@@ -2,7 +2,7 @@ type: ItemTurret
 name: Ballesta
 description: Dispara virotes. Usa cobre, hierro o bronce como munición.
 size: 2
-health: 450
+health: 250
 category: turret
 reload: 15
 range: 140
