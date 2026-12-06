@@ -1,0 +1,26 @@
+type: LightBlock
+name: Iluminador Pequeño
+description: Ilumina los alrededores. Perfecto para sectores oscuros.
+category: effect
+health: 50
+brightness: 0.75
+radius: 120
+
+requirements: [
+  copper-wire/1
+  silica-glass/4
+  iron-ingot/5
+]
+
+consumes: {
+  power: 0.05
+}
+
+research: {
+  parent: low-voltage-tower
+  requirements: [
+    iron-ingot/1250
+    copper-wire/50
+    silica-glass/50
+  ]
+}
