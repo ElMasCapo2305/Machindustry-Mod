@@ -1,0 +1,35 @@
+type: PowerTurret
+name: Torreta de Arco
+description: Lanza descargas eléctricas a corta distancia. Solo ataca a tierra.
+category: turret
+size: 1
+health: 260
+reload: 35
+range: 90
+shootCone: 40
+rotateSpeed: 8
+targetAir: false
+
+requirements: [
+  copper-coil/3
+  iron-ingot/35
+]
+
+shootType: {
+  type: LightningBulletType
+  damage: 20
+  lightningLength: 25
+  collidesAir: false
+}
+
+consumes: {
+  power: 1.2
+}
+
+research: {
+  parent: accumulator
+  requirements: [
+    iron-ingot/200
+    copper-coil/30
+  ]
+}
