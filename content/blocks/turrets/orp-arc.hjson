@@ -28,7 +28,7 @@ consumes: {
 }
 
 research: {
-  parent: low-voltage-tower
+  parent: orp-ballista
   requirements: [
     iron-ingot/1250
     bronze-gear/250
