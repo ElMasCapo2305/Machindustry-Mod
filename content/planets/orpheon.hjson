@@ -4,6 +4,7 @@ sectorSize: 2
 startSector: 0
 defaultCore: colonus-core
 allowLaunchLoadout: true
+launchCapacityMultiplier: 0.77
 parent: moriens
 solarSystem: moriens
 orbitRadius: 80
