@@ -32,7 +32,7 @@ research: {
   objectives: [
     {
       type: Unlock
-      block: era2
+      block: bronze-kiln
     }
   ]
 }
