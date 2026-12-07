@@ -12,7 +12,7 @@ requirements: [
 ]
 
 research: {
-  parent: colonus-core
+  parent: era1
   requirements: [
     copper/15
   ]
