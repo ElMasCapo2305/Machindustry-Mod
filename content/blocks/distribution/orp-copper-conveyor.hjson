@@ -1,5 +1,5 @@
 type: Conveyor
-name: Cinta transportadora
+name: Cinta Transportadora
 description: Cinta transportadora simple hecha de cobre y otros recursos básicos. Sirve para transportar recursos de forma lenta hacia el núcleo o circuitos.
 size: 1
 health: 100
