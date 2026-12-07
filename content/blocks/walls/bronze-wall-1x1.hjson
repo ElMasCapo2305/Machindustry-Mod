@@ -1,5 +1,5 @@
 type: Wall
-name: Muro de bronce
+name: Muro de Bronce
 description: Defensa barata contra proyectiles enemigos.
 size: 1
 health: 320
