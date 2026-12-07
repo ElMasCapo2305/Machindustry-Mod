@@ -26,7 +26,7 @@ requirements: [
 ]
 
 research: {
-  parent: era2
+  parent: z-era2
   requirements: [
     iron-ingot/650
     bronze-gear/200
