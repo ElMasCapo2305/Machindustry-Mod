@@ -31,4 +31,8 @@ research: {
     iron-ingot/650
     bronze-gear/200
   ]
+  objectives:[
+    {
+      type: Unlock
+      block: era2
 }
