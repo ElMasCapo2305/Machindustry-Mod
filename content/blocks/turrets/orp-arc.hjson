@@ -39,5 +39,9 @@ research: {
       type: SectorComplete
       preset: sector32-orpheon
     }
+    {
+      type: Unlock
+      block: era2
+    }
   ]
 }
