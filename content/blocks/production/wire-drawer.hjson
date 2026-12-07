@@ -22,7 +22,7 @@ requirements: [
 ]
 
 research: {
-  parent: era2
+  parent: z-era2
   requirements: [
     copper/1000
     iron-ingot/500
