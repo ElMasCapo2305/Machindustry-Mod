@@ -22,7 +22,7 @@ requirements: [
 ]
 
 research: {
-  parent: z-prima-lux-era2
+  parent: gear-press
   requirements: [
     copper/1000
     iron-ingot/500
