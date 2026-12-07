@@ -5,7 +5,7 @@ size: 1
 health: 1
 
 research: {
-  parent: albores-era1
+  parent: era1
   requirements: [
     iron-ingot/2000
     bronze-gear/1000
