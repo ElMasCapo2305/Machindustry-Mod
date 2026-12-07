@@ -33,6 +33,10 @@ research: {
   ]
   objectives:[
     {
+      type: SectorComplete
+      preset: sector0-orpheon
+    }
+    {
       type: Unlock
       block: era2
     }
