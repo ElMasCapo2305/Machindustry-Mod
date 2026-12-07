@@ -1,5 +1,5 @@
 type: PowerNode
-name: Nodo de Energía
+name: Torre de Baja Tensión
 description: Conecta generadores y consumidores con cables.
 category: power
 health: 50
