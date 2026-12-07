@@ -29,4 +29,10 @@ research: {
     copper/1250
     iron-ingot/900
   ]
+  objectives: [
+    {
+      type: Unlock
+      block: era2
+    }
+  ]
 }
