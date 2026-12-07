@@ -1,5 +1,5 @@
 type: GenericCrafter
-name: Prensa de engranaje
+name: Prensa de Engranajes
 description: Fabrica engranajes de bronce a mano. Muy lento.
 size: 2
 health: 150
