@@ -24,7 +24,7 @@ consumes: {
 outputItem: silica-glass/1
 
 research: {
-  parent: coil-winder
+  parent: bronze-kiln
   requirements: [
     copper/1250
     iron-ingot/900
