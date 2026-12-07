@@ -1,0 +1,18 @@
+localizedName: ???
+planet: orpheon
+sector: 87
+difficulty: 6
+captureWave: 15
+requireUnlock: true
+allowLaunchLoadout: true
+launchCapacityMultiplier: 1
+
+research: {
+  parent: sector16-orpheon
+objectives: [
+    {
+      type: SectorComplete
+      preset: sector16-orpheon
+    }
+  ]
+}
