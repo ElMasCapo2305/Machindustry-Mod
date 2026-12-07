@@ -26,7 +26,7 @@ requirements: [
 ]
 
 research: {
-  parent: colonus-core
+  parent: z-prima-lux-era2
   requirements: [
     iron-ingot/650
     bronze-gear/200
