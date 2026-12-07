@@ -1,0 +1,22 @@
+type: Wall
+name: Era Lux Crescens
+description: Las primeras tecnologías capaces de producir energía en masa y utilizarla.
+size: 1
+health: 1
+
+research: {
+  parent: z-era2
+  requirements: [
+    iron-ingot/2500
+    bronze-gear/1500
+    bronze-ingot/1250
+    tin-ingot/1000
+    silica-glass/500
+  ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: sector16-orpheon
+    }
+  ]
+}
