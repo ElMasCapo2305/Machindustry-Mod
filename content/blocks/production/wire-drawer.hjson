@@ -32,4 +32,6 @@ research: {
     {
       type: Unlock
       block: era2
+    }
+  ]
 }
