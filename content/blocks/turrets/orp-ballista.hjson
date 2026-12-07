@@ -50,7 +50,7 @@ ammoTypes: {
 shootSound: ballista-shoot
 
 research: {
-  parent: albores-era1
+  parent: colonus-core
   requirements: [
     copper/100
     iron-ingot/50
