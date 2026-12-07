@@ -2,7 +2,7 @@ localizedName: Valle Angosto
 planet: orpheon
 sector: 16
 difficulty: 6
-captureWave: 15
+captureWave: 10
 requireUnlock: true
 allowLaunchLoadout: true
 launchCapacityMultiplier: 1
