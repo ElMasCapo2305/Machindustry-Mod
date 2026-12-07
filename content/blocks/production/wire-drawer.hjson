@@ -22,7 +22,7 @@ requirements: [
 ]
 
 research: {
-  parent: gear-press
+  parent: era2
   requirements: [
     copper/1000
     iron-ingot/500
