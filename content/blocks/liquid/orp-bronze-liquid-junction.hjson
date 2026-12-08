@@ -1,0 +1,20 @@
+type: LiquidJunction
+name: Cruce de Líquidos
+description: Cruza dos líneas de líquido sin que se mezclen.
+category: liquid
+health: 50
+solid: false
+underBullets: true
+
+requirements: [
+  silica-glass/3
+  bronze-ingot/3
+]
+
+research: {
+  parent: copper-conduit
+  requirements: [
+    silica-glass/250
+    bronze-ingot/250
+  ]
+}
