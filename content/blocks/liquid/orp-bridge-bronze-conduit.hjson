@@ -15,7 +15,7 @@ requirements: [
 ]
 
 research: {
-  parent: orp-mechanical-pump
+  parent: orp-bronze-liquid-router
   requirements: [
     silica-glass/250
     bronze-ingot/250
