@@ -1,1 +1,25 @@
+type: Pump
+name: Bomba Mecánica
+description: Extrae líquido de las casillas que tiene debajo. No necesita energía.
+category: liquid
+size: 1
+health: 150
+pumpAmount: 0.1167
+liquidCapacity: 10
 
+requirements: [
+  bronze-ingot/25
+  iron-ingot/15
+  bronze-gear/10
+  silica-glass/10
+]
+
+research: {
+  parent: z-era3
+  requirements: [
+    bronze-ingot/1000
+    iron-ingot/1000
+    bronze-gear/500
+    silica-glass/500
+  ]
+}
