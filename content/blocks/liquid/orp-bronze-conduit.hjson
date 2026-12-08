@@ -1,0 +1,22 @@
+type: Conduit
+name: Tubería de Bronce
+description: Transporta líquidos.
+category: liquid
+health: 50
+liquidCapacity: 10
+leaks: true
+junctionReplacement: orp-bronze-liquid-junction
+bridgeReplacement: orp-bridge-bronze-conduit
+
+requirements: [
+  bronze-ingot/1
+  silica-glass/1
+]
+
+research: {
+  parent: mechanical-pump
+  requirements: [
+    bronze-ingot/750
+    silica-glass/250
+  ]
+}
