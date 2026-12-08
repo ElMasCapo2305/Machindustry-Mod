@@ -3,6 +3,7 @@ name: Taladro Mecánico Orpheano
 description: Extrae minerales básicos del suelo.
 category: production
 size: 2
+health: 150
 tier: 2
 drillTime: 600
 liquidBoostIntensity: 1
