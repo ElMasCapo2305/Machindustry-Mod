@@ -12,7 +12,7 @@ requirements: [
 ]
 
 research: {
-  parent: copper-conduit
+  parent: orp-bronze-conduit
   requirements: [
     silica-glass/250
     bronze-ingot/250
