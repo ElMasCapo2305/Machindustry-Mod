@@ -14,7 +14,7 @@ requirements: [
 ]
 
 research: {
-  parent: mechanical-pump
+  parent: orp-mechanical-pump
   requirements: [
     bronze-ingot/250
     silica-glass/250
