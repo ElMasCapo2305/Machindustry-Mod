@@ -1,0 +1,18 @@
+type: Wall
+name: Muro de Acero
+description: Defensa contra proyectiles enemigos.
+size: 1
+health: 640
+
+requirements: [
+  steel-ingot/6
+]
+
+category: defense
+
+research: {
+parent: z-era3
+  requirements: [
+    steel-ingot/60
+  ]
+}
