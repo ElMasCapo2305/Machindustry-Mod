@@ -1,0 +1,23 @@
+type: LiquidBridge
+name: Tubería Puente de Bronce
+description: Lleva líquido por encima de otros bloques y obstáculos.
+category: liquid
+health: 50
+range: 4
+hasPower: false
+fadeIn: false
+moveArrows: false
+arrowSpacing: 6
+
+requirements: [
+  silica-glass/8
+  bronze-ingot/4
+]
+
+research: {
+  parent: orp-mechanical-pump
+  requirements: [
+    silica-glass/250
+    bronze-ingot/250
+  ]
+}
