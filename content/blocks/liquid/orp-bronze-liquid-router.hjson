@@ -1,0 +1,21 @@
+type: LiquidRouter
+name: Enrutador de Líquidos
+description: Reparte el líquido entre sus salidas.
+category: liquid
+health: 50
+liquidCapacity: 20
+solid: false
+underBullets: true
+
+requirements: [
+  copper/3
+  bronze-ingot/3
+]
+
+research: {
+  parent: orp-bronze-liquid-junction
+  requirements: [
+    copper/250
+    bronze-ingot/250
+  ]
+}
