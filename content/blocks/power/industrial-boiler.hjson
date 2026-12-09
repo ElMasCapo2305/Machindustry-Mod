@@ -1,0 +1,27 @@
+type: ConsumeGenerator
+name: Máquina de Vapor
+description: Maquina que utiliza el movimiento del vapor para generar energía eléctrica.
+size: 2
+health: 150
+category: power
+powerProduction: 1.25
+
+requirements: [
+  steel-sheet/50
+  silica-glass/50
+]
+
+consumes: { 
+  liquid: {
+    liquid: steam
+    amount: 1
+  }
+}
+
+research: {
+  parent: industrial-boiler
+  requirements: [
+    steel-sheet/500
+    silica-glass/500
+  ]
+}
