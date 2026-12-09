@@ -7,8 +7,9 @@ category: power
 powerProduction: 1.25
 
 requirements: [
-  steel-sheet/50
-  silica-glass/50
+  bronze-gear/50
+  iron-ingot/25
+  steel-ingot/25
 ]
 
 consumes: { 
@@ -21,7 +22,8 @@ consumes: {
 research: {
   parent: industrial-boiler
   requirements: [
-    steel-sheet/500
-    silica-glass/500
+    iron-ingot/1000
+    bronze-gear/500
+    steel-ingot/250
   ]
 }
