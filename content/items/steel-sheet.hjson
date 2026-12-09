@@ -1,0 +1,9 @@
+type: Item
+name: Lamina de Acero
+description: Lamina de acero, perfecta para resistir grandes presiones. 
+cost: 1
+color: ffffff
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
