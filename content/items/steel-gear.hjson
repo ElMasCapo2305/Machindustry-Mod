@@ -1,0 +1,5 @@
+type: Item
+name: Engranaje de Acero
+description: Pieza mecánica de acero, necesaria en muchas maquinarias.
+color: "997648"
+cost: 0.75
