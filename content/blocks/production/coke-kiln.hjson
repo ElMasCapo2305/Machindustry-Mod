@@ -1,0 +1,32 @@
+type: GenericCrafter
+name: Horno de Coque
+description: Quema carbón a altas temperaturas para fabricar coque.
+size: 2
+health: 150
+category: crafting
+hasItems: true
+craftTime: 90
+updateEffect: smeltsmoke
+
+requirements: [
+  copper/50
+  iron-ingot/50
+  silica-glass/25
+]
+
+consumes: {
+  items: [
+    coal/3
+  ]
+}
+
+outputItem: coke/2
+
+research: {
+  parent: z-era3
+  requirements: [
+    copper/1000
+    iron-ingot/1000
+    silica-glass/500
+  ]
+}
