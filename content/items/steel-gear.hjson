@@ -1,6 +1,6 @@
 type: Item
 name: Engranaje de Acero
-description: Pieza mecánica de acero, necesaria en muchas maquinarias.
+description: Pieza mecánica de acero, necesaria en maquinarias avanzadas y pesadas.
 color: "687681FF"
 cost: 1
 research: bronze-gear
