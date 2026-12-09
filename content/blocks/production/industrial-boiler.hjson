@@ -1,0 +1,36 @@
+type: GenericCrafter
+name: Caldera Industrial 
+description: Hierve agua utilizando coque para crear vapor..
+size: 2
+health: 150
+category: crafting
+hasItems: true
+hasLiquid: true
+craftTime: 90
+updateEffect: smeltsmoke
+
+requirements: [
+  steel-sheet/50
+  silica-glass/50
+]
+
+consumes: {
+  items:
+    coke/3
+  ]
+  liquid: {
+  liquid: water
+  amount: 1.5
+  }
+}
+
+outputLiquid: steam
+amount: 1
+
+research: {
+  parent: orp-mechanical-pump
+  requirements: [
+    steel-sheet/50
+    silica-glass/50
+  ]
+}
