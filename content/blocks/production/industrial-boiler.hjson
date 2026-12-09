@@ -1,11 +1,12 @@
 type: GenericCrafter
-name: Caldera Industrial 
-description: Hierve agua utilizando coque para crear vapor..
+name: Caldera Industrial
+description: Hierve agua utilizando coque para crear vapor.
 size: 2
 health: 150
 category: crafting
 hasItems: true
-hasLiquid: true
+hasLiquids: true
+liquidCapacity: 50
 craftTime: 90
 updateEffect: smeltsmoke
 
@@ -20,13 +21,13 @@ consumes: {
   ]
   liquid: {
   liquid: water
-  amount: 1.5
+  amount: 0.75
   }
 }
 
 outputLiquid: {
   liquid: steam
-  amount: 1
+  amount: 0.5
 }
 
 research: {
