@@ -5,5 +5,5 @@ color: "ABFFEEFF"
 gas: true
 viscosity: 0.2
 temperature: 0.5
-heatCapacity: 0.4
+heatCapacity: 0.2
 research: bronze-ingot
