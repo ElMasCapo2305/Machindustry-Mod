@@ -7,8 +7,8 @@ category: power
 powerProduction: 1.25
 
 requirements: [
-  bronze-gear/50
-  iron-ingot/25
+  iron-ingot/50
+  bronze-gear/25
   steel-ingot/25
 ]
 
