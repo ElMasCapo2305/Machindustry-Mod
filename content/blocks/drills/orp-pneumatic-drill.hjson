@@ -1,0 +1,22 @@
+type: Drill
+name: Taladro Neumático
+description: Extrae minerales intermedios del suelo.
+category: production
+size: 2
+health: 150
+tier: 3
+drillTime: 900
+liquidBoostIntensity: 1
+
+requirements: [
+  steel-ingot/18
+  steel-gear/10
+]
+
+research: {
+  parent: steel-kiln
+  requirements: [
+    steel-ingot/200
+    steel-gear/100
+  ]
+}
