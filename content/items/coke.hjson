@@ -3,5 +3,6 @@ name: Coque
 description: Material inflamable, utilizado como combustible y como materia prima de algunos recursos. 
 cost: 0.5
 color: "4A4A4AFF"
+hardness: 2
 flammability: 1.25
 research: iron-ingot
