@@ -8,7 +8,7 @@ solid: false
 underBullets: true
 
 requirements: [
-  copper/3
+  silica-glass/3
   bronze-ingot/3
 ]
 
