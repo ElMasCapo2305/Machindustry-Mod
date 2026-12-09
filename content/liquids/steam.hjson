@@ -1,7 +1,7 @@
 type: liquid
 name: Vapor
 description: Vapor a presion, utilizado en torretas y maquinarias.
-color: "cfe8ff"
+color: "ABFFEEFF"
 gas: true
 viscosity: 0.2
 temperature: 0.5
