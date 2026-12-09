@@ -1,0 +1,32 @@
+type: GenericCrafter
+name: Horno de Acero
+description: Funde hierro y coque para hacer acero. Rapido.
+size: 2
+health: 150
+category: crafting
+hasItems: true
+craftTime: 90
+updateEffect: smeltsmoke
+
+requirements: [
+  iron-ingot/50
+  bronze-ingot/25
+]
+
+consumes: {
+  power: 1.5
+  items: [
+    iron-ingot/1
+    coke/1
+  ]
+}
+
+outputItem: steel-ingot/2
+
+research: {
+  parent: coke-kiln
+  requirements: [
+    iron-ingot/1500
+    bronze-ingot/500
+  ]
+}
