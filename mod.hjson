@@ -2,5 +2,5 @@ name: "machindustry"
 displayName: "Machindustry"
 author: "ElMasCapo"
 description: "Un mod industrial, era por era."
-version: "0.1.4"
+version: "0.1.6"
 minGameVersion: 146
