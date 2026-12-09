@@ -33,7 +33,7 @@ outputLiquid: {
 research: {
   parent: orp-mechanical-pump
   requirements: [
-    steel-sheet/50
-    silica-glass/50
+    steel-sheet/500
+    silica-glass/500
   ]
 }
