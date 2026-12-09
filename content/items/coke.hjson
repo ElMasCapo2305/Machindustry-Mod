@@ -2,7 +2,7 @@ type: Item
 name: Coque
 description: Material inflamable, utilizado como combustible y como materia prima de algunos recursos. 
 cost: 0.5
-color: "B09329FF"
+color: "4A4A4AFF"
 explosiveness: 0
 flammability: 1.25
 radioactivity: 0
