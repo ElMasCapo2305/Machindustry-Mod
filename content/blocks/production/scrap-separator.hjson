@@ -20,7 +20,7 @@ consumes: {
 }
 
 results: [
-  iron-ingot/6
+  iron-ingot/5
   tin-ingot/3
 ]
 
