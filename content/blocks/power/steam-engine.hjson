@@ -8,8 +8,8 @@ powerProduction: 1.25
 
 requirements: [
   iron-ingot/50
+  bronze-ingot/25
   bronze-gear/25
-  steel-ingot/25
 ]
 
 consumes: { 
@@ -23,7 +23,7 @@ research: {
   parent: industrial-boiler
   requirements: [
     iron-ingot/1000
-    bronze-gear/500
-    steel-ingot/250
+    bronze-ingot/500
+    bronze-gear/250
   ]
 }
