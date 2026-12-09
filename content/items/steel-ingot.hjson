@@ -3,4 +3,4 @@ name: Lingote de Acero
 description: Metal resistente que se obtiene al fundir hierro y carbón.
 color: "7D8B96FF"
 cost: 0.5
-research: iron-ingot
+research: coke
