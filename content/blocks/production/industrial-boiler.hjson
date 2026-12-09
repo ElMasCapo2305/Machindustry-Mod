@@ -21,13 +21,13 @@ consumes: {
   ]
   liquid: {
   liquid: water
-  amount: 0.75
+  amount: 0.5
   }
 }
 
 outputLiquid: {
   liquid: steam
-  amount: 0.5
+  amount: 0.35
 }
 
 research: {
