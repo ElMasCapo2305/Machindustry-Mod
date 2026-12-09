@@ -15,7 +15,7 @@ requirements: [
 ]
 
 consumes: {
-  items:
+  items: [
     coke/3
   ]
   liquid: {
@@ -24,8 +24,10 @@ consumes: {
   }
 }
 
-outputLiquid: steam
-amount: 1
+outputLiquid: {
+  liquid: steam
+  amount: 1
+}
 
 research: {
   parent: orp-mechanical-pump
