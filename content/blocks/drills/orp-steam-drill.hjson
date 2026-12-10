@@ -22,15 +22,15 @@ consumes: {
 }
 
 research: {
-  parent: z-era3
+  parent: colonus-core
   requirements: [
     steel-ingot/1000
     steel-gear/500
   ]
   objectives: [
     {
-      type: Unlock
-      block: orp-mechanical-pump
+      type: Research
+      content: orp-mechanical-pump
     }
   ]
 }
