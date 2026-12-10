@@ -1,0 +1,30 @@
+type: GenericCrafter
+name: Prensa de Engranajes de Acero
+description: Fabrica engranajes de acero utilizando energía. Rápida.
+size: 2
+health: 150
+category: crafting
+hasItems: true
+craftTime: 90
+
+requirements: [
+  iron-ingot/75
+  bronze-gear/75
+]
+
+consumes: {
+  items: [
+    steel-ingot/1
+    bronze-gear/2
+  ]
+}
+
+outputItem: steel-gear/2
+
+research: {
+  parent: bronze-kiln
+  requirements: [
+    iron-ingot/1500
+    bronze-gear/1250
+  ]
+}
