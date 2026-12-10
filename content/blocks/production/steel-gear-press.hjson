@@ -13,6 +13,7 @@ requirements: [
 ]
 
 consumes: {
+  power: 0.75
   items: [
     steel-ingot/1
     bronze-gear/2
