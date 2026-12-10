@@ -30,7 +30,7 @@ research: {
   objectives: [
     {
       type: Research
-      content: orp-mechanical-pump
+      content: z-era3
     }
   ]
 }
