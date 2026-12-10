@@ -27,4 +27,10 @@ research: {
     steel-ingot/1000
     steel-gear/500
   ]
+  objectives: [
+    {
+      type: Unlock
+      block: orp-mechanical-pump
+    }
+  ]
 }
