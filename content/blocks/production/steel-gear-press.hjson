@@ -22,7 +22,7 @@ consumes: {
 outputItem: steel-gear/2
 
 research: {
-  parent: bronze-kiln
+  parent: steel-kiln
   requirements: [
     iron-ingot/1500
     bronze-gear/1250
