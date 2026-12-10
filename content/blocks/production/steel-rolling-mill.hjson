@@ -1,0 +1,30 @@
+type: GenericCrafter
+name: Laminadora de Acero
+description: Fabrica laminas de acero utilizando energía. Rapida.
+size: 2
+health: 150
+category: crafting
+hasItems: true
+craftTime: 90
+
+requirements: [
+  steel-ingot/50
+  steel-gear/25
+]
+
+consumes: {
+  power: 0.75
+  items: [
+    steel-ingot/1 
+  ]
+}
+
+outputItem: steel-sheet/1
+
+research: {
+  parent: steel-gear-press
+  requirements: [
+    steel-ingot/250
+    steel-gear/100
+  ]
+}
