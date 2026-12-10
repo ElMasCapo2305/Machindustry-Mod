@@ -7,6 +7,7 @@ category: crafting
 hasPower: false
 hasLiquids: false
 craftTime: 120
+updateEffect: smeltsmoke
  
 requirements: [
   copper/30
