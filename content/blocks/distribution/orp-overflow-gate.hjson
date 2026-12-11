@@ -2,7 +2,7 @@ type: OverflowGate
 name: Compuerta de Desborde
 description: Envía los objetos al frente. Si el frente está lleno, los saca por los lados.
 category: distribution
-health: 30
+health: 75
 buildCostMultiplier: 3
 underBullets: true
 
