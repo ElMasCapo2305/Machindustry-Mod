@@ -3,7 +3,7 @@ name: Clasificador Invertido
 description: Desvía el objeto elegido y deja pasar todos los demás.
 category: distribution
 invert: true
-health: 30
+health: 75
 buildCostMultiplier: 3
 underBullets: true
 
