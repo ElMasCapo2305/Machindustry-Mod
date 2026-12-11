@@ -5,7 +5,7 @@ category: production
 size: 2
 health: 150
 tier: 3
-drillTime: 300
+drillTime: 225
 liquidBoostIntensity: 1
 
 requirements: [
