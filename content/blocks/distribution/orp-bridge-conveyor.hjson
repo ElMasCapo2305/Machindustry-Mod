@@ -2,7 +2,7 @@ type: BufferedItemBridge
 name: Puente de Cinta
 description: Lleva objetos por encima de otras cintas y obstáculos.
 category: distribution
-health: 80
+health: 75
 range: 4
 speed: 74
 arrowSpacing: 6
