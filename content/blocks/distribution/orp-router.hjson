@@ -2,6 +2,7 @@ type: Router
 name: Enrutador
 description: Reparte los objetos entrantes hasta en tres direcciones.
 category: distribution
+health: 75
 speed: 8
 buildCostMultiplier:4 
 underBullets: true
