@@ -4,7 +4,7 @@ description: Extrae líquido de las casillas que tiene debajo. No necesita energ
 category: liquid
 size: 1
 health: 150
-pumpAmount: 0.1167
+pumpAmount: 0.25
 liquidCapacity: 10
 
 requirements: [
