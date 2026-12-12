@@ -1,7 +1,7 @@
 type: GenericCrafter
 name: Caldera Industrial
 description: Hierve agua utilizando coque para crear vapor.
-size: 2
+size: 3
 health: 150
 category: crafting
 hasItems: true
