@@ -3,7 +3,7 @@ name: Tubería de Bronce
 description: Transporta líquidos.
 category: liquid
 health: 50
-liquidCapacity: 10
+liquidCapacity: 18
 leaks: true
 junctionReplacement: orp-bronze-liquid-junction
 bridgeReplacement: orp-bridge-bronze-conduit
