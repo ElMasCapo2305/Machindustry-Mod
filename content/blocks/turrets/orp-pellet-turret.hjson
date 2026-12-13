@@ -49,4 +49,10 @@ research: {
     steel-ingot/500
     bronze-gear/750
   ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: sector25-orpheon
+    }
+  ]
 }
