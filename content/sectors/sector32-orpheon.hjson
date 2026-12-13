@@ -1,7 +1,7 @@
 localizedName: Pradera Chatarrera
 planet: orpheon
 sector: 32
-difficulty: 6
+difficulty: 5
 captureWave: 10
 requireUnlock: true
 allowLaunchLoadout: true
