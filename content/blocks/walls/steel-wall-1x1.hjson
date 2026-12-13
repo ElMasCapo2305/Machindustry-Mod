@@ -15,6 +15,10 @@ parent: z-era3
   requirements: [
     steel-ingot/60
   ]
-  objectives: {
-    
+  objectives: [
+    {
+      type: Research
+      content: steel-kiln
+    }
+  ]
 }
