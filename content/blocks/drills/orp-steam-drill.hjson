@@ -3,7 +3,7 @@ name: Taladro de Vapor
 description: Extrae minerales intermedios de forma rápida del suelo.
 category: production
 size: 2
-health: 150
+health: 200
 tier: 3
 drillTime: 225
 liquidBoostIntensity: 1
