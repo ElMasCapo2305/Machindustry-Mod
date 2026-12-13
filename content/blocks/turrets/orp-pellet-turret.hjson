@@ -1,6 +1,7 @@
 type: ItemTurret
 name: Torreta de Balines
 description: Dispara pequeñas bolas. Usa estaño como munición.
+details: "ADVERTENCIA: Colocar demasiadas torretas puede provocar bajones de fps o tirones."
 size: 2
 health: 250
 category: turret
