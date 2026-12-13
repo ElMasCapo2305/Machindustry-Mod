@@ -19,4 +19,10 @@ research: {
     steel-ingot/200
     steel-gear/100
   ]
+  objectives: [
+    {
+      type: SectorComplete 
+      preset: sector25-orpheon
+    }
+  ]
 }
