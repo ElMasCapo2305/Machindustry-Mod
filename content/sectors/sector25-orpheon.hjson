@@ -1,0 +1,18 @@
+localizedName: Fabrica de Acero
+planet: orpheon
+sector: 25
+difficulty: 5
+captureWave: 15
+requireUnlock: true
+allowLaunchLoadout: true
+launchCapacityMultiplier: 1
+
+research: {
+  parent: sector87-orpheon
+objectives: [
+    {
+      type: SectorComplete
+      preset: sector87-orpheon
+    }
+  ]
+}
