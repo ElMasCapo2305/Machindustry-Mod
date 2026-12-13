@@ -3,7 +3,7 @@ name: Taladro Neumático
 description: Extrae minerales intermedios del suelo.
 category: production
 size: 2
-health: 150
+health: 300
 tier: 3
 drillTime: 450
 liquidBoostIntensity: 1
