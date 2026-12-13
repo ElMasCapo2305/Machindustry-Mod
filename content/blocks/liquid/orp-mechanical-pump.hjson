@@ -22,10 +22,10 @@ research: {
     bronze-gear/500
     silica-glass/500
   ]
-  objectives: {
-    [
+  objectives: [
+    {
       type: SectorComplete
       preset: sector25-orpheon
-    ]
-  }
+    }
+  ]
 }
