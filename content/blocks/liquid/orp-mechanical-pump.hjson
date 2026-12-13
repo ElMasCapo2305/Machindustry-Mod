@@ -24,4 +24,8 @@ research: {
   ]
   objectives: {
     [
+      type: SectorComplete
+      preset: sector25-orpheon
+    ]
+  }
 }
