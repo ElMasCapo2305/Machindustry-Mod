@@ -1,0 +1,51 @@
+type: ItemTurret
+name: Torreta de Balines
+description: Dispara pequeñas bolas. Usa estaño o acero como munición.
+size: 2
+health: 250
+category: turret
+reload: 8
+range: 120
+inaccuracy: 8
+maxAmmo: 30
+targetAir: true
+
+requirements: [
+  iron-ingot/25
+  steel-ingot/15
+  bronze-gear/15
+]
+
+ammoTypes: {
+  tin-ingot: {
+    type: BasicBulletType
+    damage: 10
+    speed: 4
+    lifetime: 30
+    width: 3
+    height: 5
+    ammoMultiplier: 3
+
+    fragBullets: 4
+    fragRandomSpread: 360
+    fragVelocityMin: 0.5
+    fragVelocityMax: 1
+    fragBullet: {
+      type: BasicBulletType
+      damage: 5
+      speed: 2.5
+      lifetime: 14
+      width: 2
+      height: 3
+    }
+  }
+}
+
+research: {
+  parent: steel-wall-2x2
+  requirements: [
+    iron-ingot/1000
+    steel-ingot/500
+    bronze-gear/750
+  ]
+}
