@@ -32,6 +32,6 @@ research: {
     {
       type: SectorComplete
       preset: sector16-orpheon
-    ]
+    }
   ]
 }
