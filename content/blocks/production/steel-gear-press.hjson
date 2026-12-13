@@ -28,4 +28,10 @@ research: {
     iron-ingot/1500
     bronze-gear/1250
   ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: sector16-orpheon
+    ]
+  ]
 }
